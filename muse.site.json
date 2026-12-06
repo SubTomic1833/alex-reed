@@ -1,0 +1,29 @@
+{
+  "idea": "minimalistic website for personal bio",
+  "templateId": "minimal",
+  "content": {
+    "siteKind": "personal",
+    "title": "Alex Reed",
+    "tagline": "Writer, traveler, thinker",
+    "intro": "A brief snapshot of who I am, what I love, and where you can find me online.",
+    "sections": [
+      {
+        "title": "About Me",
+        "body": "I write short stories, explore new cities, and enjoy quiet evenings with a good book."
+      },
+      {
+        "title": "Passions",
+        "body": "Storytelling, photography, and learning languages keep my curiosity alive."
+      },
+      {
+        "title": "Connect",
+        "body": "Find me on Twitter, Instagram, and my personal blog for updates."
+      }
+    ],
+    "closing": {
+      "headline": "Thanks for stopping by",
+      "body": "Feel free to reach out if our interests align."
+    },
+    "footerNote": "© Alex Reed"
+  }
+}
